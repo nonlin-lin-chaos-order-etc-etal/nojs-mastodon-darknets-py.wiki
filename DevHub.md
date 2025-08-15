@@ -1,1 +1,1 @@
-[DevHub/DatabaseTablesList](DevHub/DatabaseTablesList)
+[DatabaseTablesList](DatabaseTablesList)
